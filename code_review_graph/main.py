@@ -18,6 +18,8 @@ from .prompts import (
     review_changes_prompt,
 )
 from .tools import (
+import utils.transport
+import utils.session
     apply_refactor_func,
     build_or_update_graph,
     cross_repo_search_func,
